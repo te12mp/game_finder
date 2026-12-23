@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "392176018039",
+    "project_id": "game-finder-1de8c",
+    "storage_bucket": "game-finder-1de8c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:392176018039:android:985d87ef41e5eb4a379c72",
+        "android_client_info": {
+          "package_name": "iq.edu.nahrain.game_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCLs84zEWWlcqtHMXJ7LRvZZHj6z4DwD4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
